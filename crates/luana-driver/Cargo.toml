@@ -1,0 +1,10 @@
+[package]
+name = "luana-driver"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+include_dir = "0.7.4"
+luana-renderer = { version = "0.1.0", path = "../luana-renderer" }
+luana-tree = { version = "0.1.0", path = "../luana-tree" }
+mlua = { version = "0.11.6", features = ["lua54"] }
